@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&family=Overpass+Mono:wght@500;600;700&display=swap');
+
+:root {
+  --color-primary: #c800df;
+  --color-secondary: #e60076;
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-surface: #ffffff;
+  --color-text: #111827;
+  --color-text-muted: #475569;
+  --color-text-soft: #7c6a88;
+  --color-border: rgba(200, 0, 223, 0.12);
+  --color-background: #fff7fb;
+  --shadow-soft: 0 20px 60px rgba(123, 19, 107, 0.08);
+  --font-body: 'Jost', 'Noto Sans KR', sans-serif;
+  --font-mono: 'Overpass Mono', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(200, 0, 223, 0.1), transparent 28%),
+    radial-gradient(circle at top right, rgba(230, 0, 118, 0.08), transparent 24%),
+    linear-gradient(180deg, #fff7fb 0%, #fffdfd 48%, #fff7fb 100%);
+  font-family: var(--font-body);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
